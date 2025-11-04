@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DK Cinemas</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>DK Cinemas</h1>
+
+    <div class="movie-container">
+      <label for="movie">Select Movie: </label>
+      <select id="movie">
+        <option value="190">Kantara Chapter 1 (₹190)</option>
+        <option value="190">Spider-Man: No Way Home (₹190)</option>
+        <option value="160">The Batman (₹160)</option>
+        <option value="120">Dies Irae (₹120)</option>
+      </select>
+    </div>
+
+    <ul class="legend">
+      <li><div class="seat"></div>Available</li>
+      <li><div class="seat selected"></div>Selected</li>
+      <li><div class="seat booked"></div>Booked</li>
+    </ul>
+
+    <div class="seating-area">
+      <div class="seats-grid">
+        <div class="row">
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+        </div>
+        <div class="row">
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+        </div>
+        <div class="row">
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+        </div>
+        <div class="row">
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+        </div>
+        <div class="row">
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+          <div class="seat"></div><div class="seat"></div><div class="seat"></div><div class="seat"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="screen">Screen This Way</div>
+
+    <div class="summary">
+      <p>Total Seats Selected: <span id="count">0</span></p>
+      <p>Total Price: ₹<span id="total">0</span></p>
+      <button id="confirm">Confirm Your Booking</button>
+    </div>
+  </div>
+</body>
+</html>
